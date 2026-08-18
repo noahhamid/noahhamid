@@ -48,11 +48,7 @@ I focus on building performant mobile apps, full-stack web solutions, and sleek 
 
 ---
 
-### 🐍 Contribution Graph
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/noahhamid/noahhamid/output/github-snake-dark.svg" alt="Snake animation" />
-</p>
 
 ---
 
