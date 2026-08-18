@@ -51,3 +51,5 @@ I focus on building performant mobile apps, full-stack web solutions, and sleek 
 ### 📫 Connect with Me
 
 * **Website / Marketplace:** [yogmarket.com](https://yogmarket.com)
+
+![Snake animation](https://raw.githubusercontent.com/noahhamid/noahhamid/output/github-snake-dark.svg)
